@@ -1,0 +1,400 @@
+
+body {
+    font-family: 'Nunito', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #F8F8F8;
+}
+
+/* Add an animation to the main content */
+.main-content {
+    opacity: 0;
+    transform: translateX(50px); /* Start from the right */
+    animation: fadeInFromRight 0.5s ease-out forwards; /* Faster Fade-in from right */
+}
+
+/* Keyframes for the fade-in from right effect */
+@keyframes fadeInFromRight {
+    0% {
+        opacity: 0;
+        transform: translateX(50px); /* Start off to the right */
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0); /* End at normal position */
+    }
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+
+.date {
+    font-size: 20px;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    color: #fff;
+    text-align: right;
+    margin-right: 30px;
+    background-color: #ddd;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column; /* Stack date and time vertically */
+    align-items: flex-end; /* Align content to the right */
+}
+
+/* Add space between date and time, or customize as needed */
+
+
+.tbl-full {
+    width: 100%;
+    border-collapse: collapse; /* Makes the borders collapse into a single line */
+    margin-top: 20px; /* Adds space between the top of the table and the previous content */
+}
+
+table tr th {
+    border-bottom: 2px solid #ddd; /* Lighter color for the bottom border */
+    padding: 15px; /* Increases padding for better spacing */
+    text-align: left;
+    background-color: #f4f4f4; /* Light gray background for header */
+    font-size: 16px; /* Increase font size for better readability */
+    font-weight: bold; /* Makes the header text bold */
+    color: #333; /* Dark text color for better contrast */
+}
+
+table tr td {
+    padding: 12px 15px; /* Adds more space inside each cell */
+    border-bottom: 1px solid #f0f0f0; /* Adds subtle bottom borders between rows */
+    text-align: left;
+    color: #555; /* Slightly lighter color for table data */
+}
+
+table tr:nth-child(even) {
+    background-color: #f9f9f9; /* Alternates row color for better readability */
+}
+
+table tr:hover {
+    background-color: #f1f1f1; /* Adds a hover effect to rows */
+}
+
+table tr td.actions button {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #333;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+table tr td.actions button:hover {
+    background-color: #4CAF50; /* Green background for Update */
+    color: white;
+}
+
+table tr td.actions .btn-delete:hover {
+    background-color: #f44336; /* Red background for Delete */
+    color: white;
+}
+
+table tr td.actions button i {
+    margin-right: 5px; /* Space between icon and text */
+}
+
+
+.btn-primary {
+    background: linear-gradient(135deg, #00796B, #FF5722); /* Gradient background */
+    border: none; /* Remove default border */
+    color: white; /* White text */
+    font-weight: bold;
+    padding: 12px 24px; /* Padding for the text */
+    text-align: center; /* Center text */
+    text-decoration: none; /* Remove underline */
+    display: inline-block; /* Display as inline-block element */
+    font-size: 16px; /* Adjust font size as needed */
+    border-radius: 30px; /* More rounded corners for an elegant look */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+    cursor: pointer; /* Change cursor to pointer on hover */
+    transition: background 0.3s, transform 0.3s; /* Smooth transition on hover */
+  }
+  
+  .btn-primary:hover {
+    background: linear-gradient(135deg, #FF5722, #00796B); /* Reverse gradient on hover */
+    transform: translateY(-2px); /* Slight lift effect on hover */
+    font-weight: bold;
+  }
+
+  .actions button {
+    background-color: transparent;
+    border: 1px solid #ccc;
+    color: #333;
+    padding: 8px 15px;
+    margin: 0 5px;
+    font-size: 14px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.actions button i {
+    margin-right: 5px; /* Adds some space between the icon and the text */
+}
+
+.actions button:hover {
+    background-color: #f0f0f0;
+}
+
+.actions .btn-update:hover {
+    background-color: #4CAF50; /* Green background for Update */
+    color: white;
+}
+
+.actions .btn-delete:hover {
+    background-color: #f44336; /* Red background for Delete */
+    color: white;
+}
+
+.actions .btn-change:hover{
+    background-color: #6536f4; /* Red background for Delete */
+    color: white;
+
+}
+
+.success{
+    color: #2ed573;
+}
+.error{
+    color: #ff4757;
+}
+
+
+.sidebar {
+    width: 200px; /* Lebar sidebar diperkecil */
+    background-color: #E0F7FA; /* Warna latar sidebar yang lebih cerah (biru muda) */
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease; /* Transisi untuk perubahan warna */
+}
+
+.sidebar h2 {
+    font-size: 18px;
+    margin: 20px 0;
+    color: #333; /* Warna teks sidebar */
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+table tr td.actions a {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #333;
+    border-radius: 5px;
+    display: inline-flex; /* Menjaga tampilan seperti tombol */
+    align-items: center; /* Menyelaraskan ikon dan teks */
+    text-decoration: none; /* Menghilangkan garis bawah */
+    transition: background-color 0.3s ease, color 0.3s ease; /* Transisi untuk efek hover */
+}
+
+table tr td.actions a:hover {
+    background-color: #4CAF50; /* Green background for Update */
+    color: white; /* White text on hover */
+}
+
+table tr td.actions .btn-delete:hover {
+    background-color: #f44336; /* Red background for Delete */
+    color: white; /* White text on hover */
+}
+
+.sidebar ul li {
+    margin: 20px 0; /* Jarak vertikal antar item */
+    display: flex; /* Menggunakan flexbox untuk tata letak */
+    align-items: center; /* Menyelaraskan item secara vertikal */
+    transition: background-color 0.3s ease, transform 0.3s ease, border-radius 0.3s ease; /* Transisi untuk latar belakang item, transformasi, dan border-radius */
+    cursor: pointer; /* Menunjukkan bahwa ini adalah elemen yang dapat diklik */
+    padding: 10px; /* Padding untuk item */
+    border-radius: 5px; /* Sudut awal item */
+}
+
+.sidebar ul li:hover {
+    background-color: #B2EBF2; /* Warna latar saat hover */
+}
+
+.sidebar ul li.active {
+    background-color: #00796B; /* Warna latar saat item aktif */
+    color: white; /* Warna teks saat item aktif */
+    transform: scale(1.1) translateX(5px); /* Efek zoom dan geser ke kanan saat item aktif */
+    border-radius: 25px; /* Mengubah bentuk menjadi lebih bulat saat aktif */
+}
+
+.sidebar ul li.active i {
+    color: #FFEB3B; /* Warna ikon saat item aktif */
+}
+
+.sidebar ul li i {
+    margin-right: 10px; /* Jarak antara ikon dan teks */
+    color: #00796B; /* Warna ikon */
+    transition: color 0.3s ease; /* Transisi untuk perubahan warna ikon */
+}
+
+.sidebar ul li a {
+    text-decoration: none; /* Menghilangkan garis bawah pada tautan */
+    color: inherit; /* Menggunakan warna teks dari elemen parent */
+    font-size: 16px; /* Ukuran font */
+    transition: color 0.3s ease; /* Transisi untuk perubahan warna teks */
+}
+
+.sidebar ul li a:hover {
+    color: white; /* Warna teks saat hover */
+}
+
+.main-content {
+    flex: 1;
+    padding: 20px;
+    background-color: #F8F8F8;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.header .date {
+    color: #999;
+}
+
+.overview {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+.overview .card {
+    padding: 20px;
+    border-radius: 10px;
+    width: 23%;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease; /* Transisi untuk efek transformasi */
+}
+
+/* Mengatur warna untuk setiap kategori */
+.overview .card:nth-child(1) {
+    background-color: #C0392B; /* Merah gelap */
+}
+
+.overview .card:nth-child(2) {
+    background-color: #F1C40F; /* Kuning gelap */
+}
+
+.overview .card:nth-child(3) {
+    background-color: #27AE60; /* Hijau gelap */
+}
+
+.overview .card:nth-child(4) {
+    background-color: #2980B9; /* Biru gelap */
+}
+
+.overview .card:hover {
+    transform: scale(1.05); /* Efek zoom saat hover */
+}
+
+.overview .card h3 {
+    margin: 0;
+    font-size: 24px;
+    color: #FFFFFF; /* Warna teks judul menjadi putih untuk kontras */
+    font: bold;
+    font-family: 'Montserrat', sans-serif; /* Menggunakan font Montserrat untuk judul */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2); /* Menambahkan efek bayangan pada teks */
+}
+
+.overview .card p {
+    color: #FFFFFF; /* Warna teks deskripsi menjadi putih untuk kontras */
+    font-family: 'Roboto', sans-serif; /* Menggunakan font Roboto untuk deskripsi */
+    font-size: 16px; /* Ukuran font deskripsi */
+    line-height: 1.5; /* Jarak antar baris untuk keterbacaan yang lebih baik */
+}
+.tbl-30 {
+    width: 100%; /* Full width for better layout */
+    margin: 20px 0; /* Space above and below the table */
+}
+
+.tbl-30 td {
+    padding: 15px; /* Increased padding for better spacing */
+    text-align: left;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: calc(100% - 20px);
+    padding: 12px; /* Increased padding */
+    border: 1px solid #ccc;
+    border-radius: 5px; /* Slightly more rounded corners */
+    box-sizing: border-box;
+    transition: border-color 0.3s; /* Smooth transition for focus */
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #4CAF50; /* Change border color to green on focus */
+    outline: none; /* Remove outline */
+}
+
+.btn-submit {
+    background-color: #ff5722; /* Vibrant orange button color */
+    color: #fff;
+    padding: 12px 20px; /* Increased padding */
+    border: none;
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer;
+    width: 100%;
+    margin-top: 15px; /* Space above the button */
+    font-size: 16px; /* Larger font size */
+    transition: background-color 0.3s; /* Smooth transition for hover */
+}
+
+.btn-submit:hover {
+    background-color: #e64a19; /* Darker shade of orange on hover */
+}
+
+/* Additional styling for green accents */
+.wrapper::before {
+    content: '';
+    display: block;
+    height: 5px; /* Height of the accent bar */
+    background-color: #4CAF50; /* Green accent color */
+    border-radius: 10px 10px 0 0; /* Rounded top corners */
+}
+
+.tbl-30 td {
+    border-bottom: 1px solid #e0e0e0; /* Light border between rows */
+}
+
+/* Additional styling for responsiveness */
+@media (max-width: 600px) {
+    .tbl-30 {
+        width: 100%; /* Full width on smaller screens */
+    }
+}
+
+.footer {
+    padding: 20px;
+    text-align: center;
+    background-color: #E1BEE7; /* Warna latar footer yang lebih cerah (ungu muda) */
+    box-shadow: 0 -1px 10px rgba(0, 0, 0, 0.1);
+}
+
